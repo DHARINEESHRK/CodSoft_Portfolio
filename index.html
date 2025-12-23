@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R.K Dharineesh | Full Stack Developer</title>
+    <meta name="description" content="Portfolio of R.K Dharineesh - CSE Student & Full Stack Developer specializing Web Development">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                        'poppins': ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#00ff88',
+                        secondary: '#0aff9d',
+                        dark: '#0a0a0a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark text-white overflow-x-hidden">
+    <header class="header fixed w-full top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 lg:px-12 py-5 flex justify-between items-center">
+            <h1 class="logo text-3xl lg:text-4xl font-bold font-poppins">
+                <span class="text-primary">R.K.Dharineesh</span><span class="text-white">.</span>
+            </h1>
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#home" class="nav-link text-gray-300 hover:text-primary transition-colors duration-300 font-inter">Home</a>
+                <a href="#about" class="nav-link text-gray-300 hover:text-primary transition-colors duration-300 font-inter">About</a>
+                <a href="#skills" class="nav-link text-gray-300 hover:text-primary transition-colors duration-300 font-inter">Skills</a>
+                <a href="#experience" class="nav-link text-gray-300 hover:text-primary transition-colors duration-300 font-inter">Journey</a>
+                <a href="#projects" class="nav-link text-gray-300 hover:text-primary transition-colors duration-300 font-inter">Projects</a>
+                <a href="#contact" class="btn-contact px-6 py-2 bg-primary/10 border-2 border-primary text-primary rounded-full hover:bg-primary hover:text-dark transition-all duration-300 font-inter">Contact</a>
+            </nav>
+            <button id="mobile-menu-btn" class="md:hidden text-3xl text-primary">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="mobile-menu md:hidden">
+            <nav class="flex flex-col gap-6 p-8">
+                <a href="#home" class="mobile-nav-link text-xl text-gray-300 hover:text-primary transition-colors duration-300">Home</a>
+                <a href="#about" class="mobile-nav-link text-xl text-gray-300 hover:text-primary transition-colors duration-300">About</a>
+                <a href="#skills" class="mobile-nav-link text-xl text-gray-300 hover:text-primary transition-colors duration-300">Skills</a>
+                <a href="#experience" class="mobile-nav-link text-xl text-gray-300 hover:text-primary transition-colors duration-300">Experience</a>
+                <a href="#projects" class="mobile-nav-link text-xl text-gray-300 hover:text-primary transition-colors duration-300">Projects</a>
+                <a href="#contact" class="mobile-nav-link text-xl text-gray-300 hover:text-primary transition-colors duration-300">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="container mx-auto px-6 lg:px-12 text-center relative z-10">
+            <div class="hero-content">
+                <p class="text-primary text-lg lg:text-xl mb-4 font-inter tracking-widest animate-fade-in-down">Hello, I'm</p>
+                <h1 class="text-5xl lg:text-7xl xl:text-8xl font-bold mb-6 font-poppins animate-fade-in-up">
+                    R.K <span class="text-gradient">Dharineesh</span>
+                </h1>
+                <div class="text-2xl lg:text-3xl mb-4 font-inter text-gray-300">
+                    <span class="text-primary">CSE Student</span> & <span class="text-primary">Web Developer</span>
+                </div>
+                <p class="text-lg lg:text-xl text-gray-400 max-w-2xl mx-auto mb-12 animate-fade-in font-inter leading-relaxed">
+                    Second-year Computer Science student passionate about software development and building practical web applications
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6 justify-center animate-fade-in-up">
+                    <a href="#projects" class="btn-primary px-8 py-4 bg-primary text-dark rounded-full font-semibold text-lg hover:shadow-primary-glow transition-all duration-300 font-inter">
+                        View My Work
+                    </a>
+                    <a href="#contact" class="btn-secondary px-8 py-4 border-2 border-primary text-primary rounded-full font-semibold text-lg hover:bg-primary hover:text-dark transition-all duration-300 font-inter">
+                        Get in Touch
+                    </a>
+                </div>
+                
+              
+                <div class="flex gap-6 justify-center mt-12 animate-fade-in">
+                    <a href="https://github.com/DHARINEESHRK" target="_blank" class="social-icon text-3xl text-gray-400 hover:text-primary transition-all duration-300 hover:scale-110">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/dharineeshrk" target="_blank" class="social-icon text-3xl text-gray-400 hover:text-primary transition-all duration-300 hover:scale-110">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:dharineeshrk213@gmail.com" class="social-icon text-3xl text-gray-400 hover:text-primary transition-all duration-300 hover:scale-110">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+      
+        <div class="scroll-indicator absolute bottom-10 left-1/2 transform -translate-x-1/2">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+
+    <section id="about" class="section-padding relative overflow-hidden">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="section-header text-center mb-16 reveal">
+                <h2 class="section-title text-4xl lg:text-5xl font-bold mb-4 font-poppins">About <span class="text-primary">Me</span></h2>
+                <div class="section-divider mx-auto"></div>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="reveal-left">
+                    <div class="about-image-container relative">
+                        <div class="about-image-bg"></div>
+                        <div class="about-image flex items-center justify-center">
+                            <img src="assets/your-image.jpeg" alt="R.K Dharineesh" class="w-full h-full object-cover rounded-lg">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reveal-right">
+                    <h3 class="text-3xl font-bold mb-6 font-poppins">I'm a <span class="text-primary">Passionate Developer</span></h3>
+                    <p class="text-gray-400 text-lg mb-6 font-inter leading-relaxed">
+                        I am a Computer Science Engineering student with a strong interest in web development, AI, and problem-solving. I enjoy building clean and creative web applications, especially projects like my AI Career Mentor and AI Chatbot. I like turning ideas into working solutions using code, design, and logic. I am always learning new technologies, exploring modern tools like Figma and GitHub, and improving my development skills through hands-on projects. My goal is to grow as a reliable and skilled software developer who builds useful, user-friendly applications.
+                    </p>
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="skills" class="section-padding bg-gradient-to-b from-transparent to-primary/5 relative overflow-hidden">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="section-header text-center mb-16 reveal">
+                <h2 class="section-title text-4xl lg:text-5xl font-bold mb-4 font-poppins">My <span class="text-primary">Skills</span></h2>
+                <div class="section-divider mx-auto"></div>
+                <p class="text-gray-400 text-lg mt-6 font-inter">Technologies I work with</p>
+            </div>
+            
+            <div class="skills-grid grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-8">
+               
+                <div class="skill-card reveal-scale">
+                    <div class="skill-icon text-6xl mb-4">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold font-inter">Python</h3>
+                </div>
+                
+           
+                <div class="skill-card reveal-scale">
+                    <div class="skill-icon text-6xl mb-4">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold font-inter">JavaScript</h3>
+                </div>
+                
+               
+                <div class="skill-card reveal-scale">
+                    <div class="skill-icon text-6xl mb-4">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold font-inter">Java</h3>
+                </div>
+                
+              
+                <div class="skill-card reveal-scale">
+                    <div class="skill-icon text-6xl mb-4">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold font-inter">HTML5</h3>
+                </div>
+                
+               
+                <div class="skill-card reveal-scale">
+                    <div class="skill-icon text-6xl mb-4">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold font-inter">CSS3</h3>
+                </div>
+                
+                
+                <div class="skill-card reveal-scale">
+                    <div class="skill-icon text-6xl mb-4">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold font-inter">C</h3>
+                </div>
+                
+               
+                <div class="skill-card reveal-scale">
+                    <div class="skill-icon text-6xl mb-4">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold font-inter">Git</h3>
+                </div>
+                
+                
+                <div class="skill-card reveal-scale">
+                    <div class="skill-icon text-6xl mb-4">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold font-inter">GitHub</h3>
+                </div>
+                
+                
+                <div class="skill-card reveal-scale">
+                    <div class="skill-icon text-6xl mb-4">
+                        <i class="fab fa-figma"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold font-inter">Figma</h3>
+                </div>
+                
+               
+                <div class="skill-card reveal-scale">
+                    <div class="skill-icon text-6xl mb-4">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold font-inter">SQL</h3>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section-padding relative overflow-hidden">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="section-header text-center mb-16 reveal">
+                <h2 class="section-title text-4xl lg:text-5xl font-bold mb-4 font-poppins">My <span class="text-primary">Journey</span></h2>
+                <div class="section-divider mx-auto"></div>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2024</div>
+                        <h3 class="text-2xl font-bold mb-3 font-poppins">🏆 AlgoRush Hackathon Winner</h3>
+                        <p class="text-gray-400 font-inter">Won <strong class="text-primary">First Place</strong> at AlgoRush Hackathon, Kathir College of Engineering. Demonstrated strong problem-solving and teamwork skills.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - 2024</div>
+                        <h3 class="text-2xl font-bold mb-3 font-poppins">Web Development Projects</h3>
+                        <p class="text-gray-400 font-inter">Built practical web applications including AI Career Mentor and AI Chatbot, focusing on clean code and user experience.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - Present</div>
+                        <h3 class="text-2xl font-bold mb-3 font-poppins">Computer Science Student</h3>
+                        <p class="text-gray-400 font-inter">Second-year B.Tech CSE student focused on software development, data structures, and algorithms. Continuously learning and improving through hands-on projects.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-padding bg-gradient-to-b from-primary/5 to-transparent relative overflow-hidden">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="section-header text-center mb-16 reveal">
+                <h2 class="section-title text-4xl lg:text-5xl font-bold mb-4 font-poppins">Featured <span class="text-primary">Projects</span></h2>
+                <div class="section-divider mx-auto"></div>
+                <p class="text-gray-400 text-lg mt-6 font-inter">Some of my recent work</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
+                
+                <div class="project-card reveal-scale">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/DHARINEESHRK/Project7-Ai_career_mentor" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-center h-full text-8xl text-primary/20">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="project-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold font-poppins">AI Career Mentor</h3>
+                        </div>
+                        <p class="text-gray-400 mb-4 font-inter">A chat-based web application that helps users explore career options with an interactive UI. Built to provide personalized career guidance.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">API</span>
+                        </div>
+                        <a href="https://github.com/DHARINEESHRK/Project7-Ai_career_mentor" target="_blank" class="project-btn">
+                            View Project <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+              
+                <div class="project-card reveal-scale">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/DHARINEESHRK/PROJECT4-Ai.ChatBot" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-center h-full text-8xl text-primary/20">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="project-icon">
+                                <i class="fas fa-comment-dots"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold font-poppins">AI Chatbot</h3>
+                        </div>
+                        <p class="text-gray-400 mb-4 font-inter">A web-based chatbot that generates responses and interacts with users dynamically. Focused on creating smooth user interactions.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Web Tech</span>
+                            <span class="tech-tag">API</span>
+                        </div>
+                        <a href="https://github.com/DHARINEESHRK/PROJECT4-Ai.ChatBot" target="_blank" class="project-btn">
+                            View Project <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12 reveal">
+                <a href="https://github.com/DHARINEESHRK" target="_blank" class="inline-block px-8 py-4 border-2 border-primary text-primary rounded-full font-semibold text-lg hover:bg-primary hover:text-dark transition-all duration-300 font-inter">
+                    View All Projects on GitHub <i class="fab fa-github ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+ 
+    <section id="contact" class="section-padding relative overflow-hidden">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="section-header text-center mb-16 reveal">
+                <h2 class="section-title text-4xl lg:text-5xl font-bold mb-4 font-poppins">Get In <span class="text-primary">Touch</span></h2>
+                <div class="section-divider mx-auto"></div>
+                <p class="text-gray-400 text-lg mt-6 font-inter">Let's work together on your next project</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-8 mb-12">
+                    <div class="contact-card reveal-scale">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 font-poppins">Email</h3>
+                        <a href="mailto:dharineeshrk213@gmail.com" class="text-gray-400 hover:text-primary transition-colors font-inter break-all">dharineeshrk213@gmail.com</a>
+                    </div>
+                    
+                    <div class="contact-card reveal-scale">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 font-poppins">LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/dharineeshrk" target="_blank" class="text-gray-400 hover:text-primary transition-colors font-inter">Connect with me</a>
+                    </div>
+                    
+                    <div class="contact-card reveal-scale">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 font-poppins">GitHub</h3>
+                        <a href="https://github.com/DHARINEESHRK" target="_blank" class="text-gray-400 hover:text-primary transition-colors font-inter">View my code</a>
+                    </div>
+                </div>
+                
+                
+                <div class="contact-form-container reveal">
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="form-group">
+                                <input type="text" id="name" placeholder="Your Name" required class="w-full px-6 py-4 bg-white/5 border border-primary/20 rounded-lg focus:outline-none focus:border-primary transition-all duration-300 font-inter">
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Your Email" required class="w-full px-6 py-4 bg-white/5 border border-primary/20 rounded-lg focus:outline-none focus:border-primary transition-all duration-300 font-inter">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject" required class="w-full px-6 py-4 bg-white/5 border border-primary/20 rounded-lg focus:outline-none focus:border-primary transition-all duration-300 font-inter">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="6" placeholder="Your Message" required class="w-full px-6 py-4 bg-white/5 border border-primary/20 rounded-lg focus:outline-none focus:border-primary transition-all duration-300 resize-none font-inter"></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="px-10 py-4 bg-primary text-dark rounded-full font-semibold text-lg hover:shadow-primary-glow transition-all duration-300 font-inter">
+                                Send Message <i class="fas fa-paper-plane ml-2"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <footer class="bg-black/50 py-8 text-center border-t border-primary/20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-400 font-inter">© 2025 R.K Dharineesh. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="https://github.com/DHARINEESHRK" target="_blank" class="text-gray-400 hover:text-primary transition-colors text-xl">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/dharineeshrk" target="_blank" class="text-gray-400 hover:text-primary transition-colors text-xl">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:dharineeshrk213@gmail.com" class="text-gray-400 hover:text-primary transition-colors text-xl">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <button id="scroll-top" class="scroll-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
